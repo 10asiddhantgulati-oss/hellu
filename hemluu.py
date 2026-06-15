@@ -1,1 +1,7 @@
-print('10000000')
+def add(a, b):
+    return a + b
+
+def sub(a, b):
+    return a - b
+print(add(9,6))
+print(sub(9,6))
